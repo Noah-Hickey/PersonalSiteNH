@@ -32,7 +32,7 @@ import ReviewCard from "../components/ReviewCard";
           {restaurantReviews.map((review) => (
             <ReviewCard
               key={review.id}
-              title={review.title}
+              name={review.name}
               category={review.category}
               location={review.location}
               score={review.score}
@@ -40,7 +40,7 @@ import ReviewCard from "../components/ReviewCard";
               date={review.date}
               tags={review.tags}
               description={review.description}
-              image={review.image}
+              videoUrl={review.videoUrl}
             />
           ))}
         </div>
